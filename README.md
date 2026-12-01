@@ -1,5 +1,9 @@
 # Danny Jackson Inc.
 
+**Live site:** https://danny-jackson-inc.pages.dev/
+
+Hosted on Cloudflare Pages. Pushes to `main` deploy automatically.
+
 A personal library of free, open-source browser tools. Plain HTML, CSS, and
 JavaScript. No build step, dependencies, backend, accounts, or analytics.
 
