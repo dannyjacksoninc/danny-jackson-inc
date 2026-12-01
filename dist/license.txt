@@ -1,21 +1,20 @@
-MIT License
+Copyright (c) 2026 Danny Jackson. All rights reserved.
 
-Copyright (c) 2026 Danny Jackson
+FREE USE OF THE HOSTED TOOLS
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may use the tools at https://danny-jackson-inc.pages.dev/ free of charge
+for their intended functions. This permission includes the browser execution
+needed to use the hosted tools.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This is not an open-source license. Except where applicable law or a
+separate license permits otherwise, no permission is granted to copy,
+modify, redistribute, rebrand, sell, sublicense, or republish the
+applications, their code, or their design without prior written permission.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Your own input and output are not claimed by this notice.
+
+The tools are provided as available, without warranties or guarantees.
+This notice does not limit rights that cannot legally be excluded and does
+not change any permissions previously granted for separately licensed versions.
+
+For permission requests, contact dannyjacksoninc@gmail.com.

@@ -7,12 +7,6 @@
   const isSafeLink = value => {
     try { return new URL(value).protocol === 'https:'; } catch { return false; }
   };
-  if (isSafeLink(config.githubUrl)) {
-    document.querySelectorAll('[data-source]').forEach(link => {
-      link.href = config.githubUrl; link.removeAttribute('download');
-      link.target = '_blank'; link.rel = 'noopener noreferrer';
-    });
-  }
   if (isSafeLink(config.donationUrl)) {
     const link = document.getElementById('donate-link');
     link.href = config.donationUrl; link.hidden = false;
